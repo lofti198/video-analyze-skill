@@ -1,0 +1,5 @@
+[
+  {"time": "00:00:42", "title": "Task statement", "note": "The client explains what the filter on the catalog page should do."},
+  {"time": "02:15", "title": "Bug shown on screen", "note": "Clicking Export does nothing, the console shows a 500 error."},
+  {"time": 431, "title": "Decision", "note": "Agreed to replace the four price fields with min / max and checkboxes."}
+]

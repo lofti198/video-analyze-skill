@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*_analysis/
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.mp3
+*.m4a
+*.wav
+*.ogg
+.DS_Store
