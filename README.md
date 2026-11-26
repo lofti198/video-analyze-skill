@@ -32,7 +32,7 @@ The first run downloads the Whisper model (default `small`, a few hundred MB) in
 Clone into your skills folder:
 
 ```bash
-git clone https://github.com/<you>/video-analyze-skill ~/.claude/skills/video-analyze
+git clone https://github.com/lofti198/video-analyze-skill ~/.claude/skills/video-analyze
 ```
 
 Or into a project: `<project>/.claude/skills/video-analyze`.
@@ -40,7 +40,7 @@ Or into a project: `<project>/.claude/skills/video-analyze`.
 ### Codex
 
 ```bash
-git clone https://github.com/<you>/video-analyze-skill ~/.agents/skills/video-analyze
+git clone https://github.com/lofti198/video-analyze-skill ~/.agents/skills/video-analyze
 ```
 
 ### Other agents
